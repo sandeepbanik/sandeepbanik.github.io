@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>document.documentElement.classList.add('js');</script>
     <title>Publications - Sandeep Banik</title>
+    <meta name="description" content="Journal articles, conference papers, and manuscripts by Sandeep Banik on shared autonomy, dynamic games, robust adaptive control, and CPS security.">
+    <meta property="og:title" content="Publications - Sandeep Banik">
+    <meta property="og:description" content="Journal articles, conference papers, and manuscripts by Sandeep Banik on shared autonomy, dynamic games, robust adaptive control, and CPS security.">
+    <meta property="og:image" content="https://sandeepbanik.github.io/images/profile-800.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <nav class="navbar">
         <div class="container">
@@ -26,11 +32,12 @@
                 <a href="awards.html">Awards</a>
                 <a href="services.html">Service</a>
                 <a href="news.html">News</a>
+                <a href="./CV.pdf" class="nav-cv" target="_blank">CV</a>
             </div>
         </div>
     </nav>
 
-    <div class="container main-content page-content">
+    <main id="main" class="container main-content page-content">
 
         <section id="publications">
             <h2>Publications</h2>
@@ -40,16 +47,26 @@
                 or in my <a href="./CV.pdf" target="_blank">CV</a>.
             </p>
 
+            <div class="pub-filter" role="search">
+                <input type="search" id="pub-search" placeholder="Search titles, authors, venues…" aria-label="Search publications">
+                <button class="chip" type="button" data-topic="all" aria-pressed="true">All</button>
+                <button class="chip" type="button" data-topic="autonomy">Shared autonomy</button>
+                <button class="chip" type="button" data-topic="learning">Learning-enabled control</button>
+                <button class="chip" type="button" data-topic="security">Games &amp; CPS security</button>
+                <button class="chip" type="button" data-topic="aerial">Aerial &amp; multi-agent</button>
+                <span class="pub-count" id="pub-count" aria-live="polite"></span>
+            </div>
+
             <h3>Refereed Journal Articles</h3>
             <ol class="pub-list">
-                <li id="J1">
+                <li id="J1" data-topic="security">
                     <span class="pub-label">[J1]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"Threshold-based Stochastic Games with Stopping States,"</span>
                     <em>IEEE Open Journal of Control Systems (OJ-CSYS)</em>, 2026, <span class="status">accepted; paper out soon</span>.
                 </li>
 
-                <li id="J2">
+                <li id="J2" data-topic="security">
                     <span class="pub-label">[J2]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"FlipDyn with Control: Resource Takeover Games with Dynamics,"</span>
@@ -57,7 +74,7 @@
                     [<a href="https://ieeexplore.ieee.org/abstract/document/11194725" target="_blank">paper</a>]
                 </li>
 
-                <li id="J3">
+                <li id="J3" data-topic="security">
                     <span class="pub-label">[J3]</span>
                     <strong>S. Banik</strong>, T. Ramachandran, A. Bhattacharya, and S. D. Bopardikar,
                     <span class="pub-title">"Automated Adversary-in-the-Loop Cyber-Physical Defense Planning,"</span>
@@ -65,7 +82,7 @@
                     [<a href="https://dl.acm.org/doi/abs/10.1145/3596222" target="_blank">paper</a>]
                 </li>
 
-                <li id="J4">
+                <li id="J4" data-topic="security">
                     <span class="pub-label">[J4]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"Attack-Resilient Path Planning Using Dynamic Games With Stopping States,"</span>
@@ -76,7 +93,7 @@
 
             <h3>Refereed Conference Proceedings</h3>
             <ol class="pub-list">
-                <li id="C1">
+                <li id="C1" data-topic="autonomy">
                     <span class="pub-label">[C1]</span>
                     <strong>S. Banik</strong> and N. Hovakimyan,
                     <span class="pub-title">"Flip-Team: Cooperative Takeover Games with Stochastic Human Override,"</span>
@@ -84,7 +101,7 @@
                     [<a href="https://arxiv.org/abs/2509.09281" target="_blank">arXiv</a>]
                 </li>
 
-                <li id="C2">
+                <li id="C2" data-topic="autonomy">
                     <span class="pub-label">[C2]</span>
                     <strong>S. Banik</strong> and N. Hovakimyan,
                     <span class="pub-title">"Principled Authority Switching for Shared Autonomy in Human-Robot Teams,"</span>
@@ -92,7 +109,7 @@
                     [<a href="https://ieeexplore.ieee.org/document/11715001" target="_blank">paper</a>]
                 </li>
 
-                <li id="C3">
+                <li id="C3" data-topic="learning">
                     <span class="pub-label">[C3]</span>
                     E. Pathak<sup class="mentee">†</sup>, A. Aboudonia, <strong>S. Banik</strong>, and N. Hovakimyan,
                     <span class="pub-title">"A Robust Task-Level Control Architecture for Learned Dynamical Systems,"</span>
@@ -100,7 +117,7 @@
                     [<a href="https://arxiv.org/pdf/2511.09790" target="_blank">paper</a>]
                 </li>
 
-                <li id="C4">
+                <li id="C4" data-topic="learning">
                     <span class="pub-label">[C4]</span>
                     A. Gahlawat, A. Aboudonia, <strong>S. Banik</strong>, N. Hovakimyan, N. Matni, A. D. Ames, G. Zardini, and A. Speranzon,
                     <span class="pub-title">"Distributionally Robust Imitation Learning: Layered Control Architecture for Certifiable Autonomy,"</span>
@@ -108,7 +125,7 @@
                     [<a href="https://arxiv.org/pdf/2512.17899" target="_blank">paper</a>]
                 </li>
 
-                <li id="C5">
+                <li id="C5" data-topic="learning aerial">
                     <span class="pub-label">[C5]</span>
                     T. Q. Nguyen<sup class="mentee">†</sup>, M. Kim, <strong>S. Banik</strong>, J. Kim, and N. Hovakimyan,
                     <span class="pub-title">"Moving-Horizon State Estimation for Unmanned Aerial Vehicles: An L1 Adaptive Optimization Approach,"</span>
@@ -116,7 +133,7 @@
                     [<a href="https://arc.aiaa.org/doi/abs/10.2514/6.2026-1959" target="_blank">paper</a>]
                 </li>
 
-                <li id="C6">
+                <li id="C6" data-topic="aerial">
                     <span class="pub-label">[C6]</span>
                     M. Aramyan<sup class="mentee">†</sup>, <strong>S. Banik</strong>, T. Bakaryan, and N. Hovakimyan,
                     <span class="pub-title">"PACT: Potential Differential Game-Based Multi-Agent Coordination for Time-Critical Missions,"</span>
@@ -124,7 +141,7 @@
                     [<a href="https://arc.aiaa.org/doi/abs/10.2514/6.2026-2168" target="_blank">paper</a>]
                 </li>
 
-                <li id="C7">
+                <li id="C7" data-topic="aerial">
                     <span class="pub-label">[C7]</span>
                     <strong>S. Banik</strong>, J. Kim, N. Hovakimyan, L. Carlone, J. Thomas, and N. G. Leveson,
                     <span class="pub-title">"Integrating Vision Systems and STPA for Robust Landing and Take-Off in VTOL Aircraft,"</span>
@@ -132,7 +149,7 @@
                     [<a href="https://doi.org/10.2514/6.2025-1324" target="_blank">paper</a>]
                 </li>
 
-                <li id="C8">
+                <li id="C8" data-topic="security">
                     <span class="pub-label">[C8]</span>
                     <strong>S. Banik</strong>, S. D. Bopardikar, and N. Hovakimyan,
                     <span class="pub-title">"FlipDyn in Graphs: Resource Takeover Games in Graphs,"</span>
@@ -140,7 +157,7 @@
                     [<a href="https://doi.org/10.1007/978-3-031-74835-6_11" target="_blank">paper</a>]
                 </li>
 
-                <li id="C9">
+                <li id="C9" data-topic="security">
                     <span class="pub-label">[C9]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"FlipDyn: A Game of Resource Takeovers in Dynamical Systems,"</span>
@@ -149,7 +166,7 @@
                     <span class="award">🏆 IEEE CSS TCSP Best Student Paper Award</span>
                 </li>
 
-                <li id="C10">
+                <li id="C10" data-topic="security">
                     <span class="pub-label">[C10]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"Stochastic Games with Stopping States and their Application to Adversarial Motion Planning Problems,"</span>
@@ -159,7 +176,7 @@
                     [<a href="https://www.youtube.com/watch?v=ytDrRTvtU3A" target="_blank">demo 2</a>]
                 </li>
 
-                <li id="C11">
+                <li id="C11" data-topic="security">
                     <span class="pub-label">[C11]</span>
                     <strong>S. Banik</strong> and S. D. Bopardikar,
                     <span class="pub-title">"Secure Route Planning Using Dynamic Games with Stopping States,"</span>
@@ -167,7 +184,7 @@
                     [<a href="https://ieeexplore.ieee.org/abstract/document/9340884" target="_blank">paper</a>]
                 </li>
 
-                <li id="C12">
+                <li id="C12" data-topic="security">
                     <span class="pub-label">[C12]</span>
                     A. Bhattacharya, T. Ramachandran, <strong>S. Banik</strong>, C. P. Dowling, and S. D. Bopardikar,
                     <span class="pub-title">"Automated Adversary Emulation for Cyber-Physical Systems via Reinforcement Learning,"</span>
@@ -175,7 +192,7 @@
                     [<a href="https://ieeexplore.ieee.org/abstract/document/9280521" target="_blank">paper</a>]
                 </li>
 
-                <li id="C13">
+                <li id="C13" data-topic="aerial">
                     <span class="pub-label">[C13]</span>
                     <strong>S. Banik</strong>, P. B. Sujit, and S. Rathinam,
                     <span class="pub-title">"Multi-AUV Coverage with Functional Constraints and Currents,"</span>
@@ -183,7 +200,7 @@
                     [<a href="https://ieeexplore.ieee.org/abstract/document/9267937" target="_blank">paper</a>]
                 </li>
 
-                <li id="C14">
+                <li id="C14" data-topic="other">
                     <span class="pub-label">[C14]</span>
                     <strong>S. Banik</strong>, S. K. Kaul, and P. B. Sujit,
                     <span class="pub-title">"Minimizing Age in Gateway Based Update Systems,"</span>
@@ -191,7 +208,7 @@
                     [<a href="https://ieeexplore.ieee.org/abstract/document/8849367" target="_blank">paper</a>]
                 </li>
 
-                <li id="C15">
+                <li id="C15" data-topic="aerial">
                     <span class="pub-label">[C15]</span>
                     <strong>S. Banik</strong>, S. Rathinam, and P. B. Sujit,
                     <span class="pub-title">"Min-Max Path Planning Algorithms for Heterogeneous, Autonomous Underwater Vehicles,"</span>
@@ -202,7 +219,7 @@
 
             <h3>Manuscripts Under Review</h3>
             <ol class="pub-list">
-                <li id="S1">
+                <li id="S1" data-topic="aerial">
                     <span class="pub-label">[S1]</span>
                     M. Jang<sup class="mentee">†</sup>, T. Q. Nguyen<sup class="mentee">†</sup>, V. Khatana, <strong>S. Banik</strong>, N. Hovakimyan, and P. Voulgaris,
                     <span class="pub-title">"Vision-Based Uncertainty-Aware Planning for Autonomous Aerial Refueling,"</span>
@@ -210,7 +227,7 @@
                     <span class="status">(Title changed to maintain anonymity.)</span>
                 </li>
 
-                <li id="S2">
+                <li id="S2" data-topic="autonomy learning">
                     <span class="pub-label">[S2]</span>
                     <strong>S. Banik</strong>, S. Agarwal, S. Jha<sup class="mentee">†</sup>, N. Hovakimyan, P. Zhao, and J. Wang,
                     <span class="pub-title">"Learning Takeover Policies for Flip-Team,"</span>
@@ -218,7 +235,7 @@
                     <span class="status">(Title changed to maintain anonymity.)</span>
                 </li>
 
-                <li id="S3">
+                <li id="S3" data-topic="autonomy">
                     <span class="pub-label">[S3]</span>
                     <strong>S. Banik</strong> and N. Hovakimyan,
                     <span class="pub-title">"Many Humans, Many Agents, One System: A Holistic Architecture for Human–AI Teaming,"</span>
@@ -227,7 +244,7 @@
             </ol>
         </section>
 
-    </div>
+    </main>
 
     <footer class="footer">
         <div class="container">

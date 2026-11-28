@@ -76,4 +76,38 @@ document.addEventListener('DOMContentLoaded', function() {
             .catch(() => {});
     }
 
+    // Publications page: search box and topic chips
+    const search = document.getElementById('pub-search');
+    const chips = document.querySelectorAll('.pub-filter .chip');
+    const countEl = document.getElementById('pub-count');
+    if (search && chips.length) {
+        const items = Array.from(document.querySelectorAll('.pub-list > li'));
+        let topic = 'all';
+        const apply = () => {
+            const q = search.value.trim().toLowerCase();
+            let shown = 0;
+            items.forEach(li => {
+                const okTopic = topic === 'all' || (li.dataset.topic || '').split(' ').includes(topic);
+                const okText = !q || li.textContent.toLowerCase().includes(q);
+                li.hidden = !(okTopic && okText);
+                if (!li.hidden) shown++;
+            });
+            // Hide a section heading when none of its papers match
+            document.querySelectorAll('.pub-list').forEach(list => {
+                const any = Array.from(list.children).some(li => !li.hidden);
+                list.hidden = !any;
+                const h = list.previousElementSibling;
+                if (h && h.tagName === 'H3') h.hidden = !any;
+            });
+            countEl.textContent = (q || topic !== 'all') ? `${shown} of ${items.length} papers` : `${items.length} papers`;
+        };
+        chips.forEach(chip => chip.addEventListener('click', () => {
+            topic = chip.dataset.topic;
+            chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+            apply();
+        }));
+        search.addEventListener('input', apply);
+        apply();
+    }
+
 });

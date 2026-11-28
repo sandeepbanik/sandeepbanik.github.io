@@ -4,21 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>document.documentElement.classList.add('js');</script>
-    <title>Sandeep Banik</title>
-    <meta name="description" content="Sandeep Banik - Postdoctoral Research Associate at UIUC developing game-theoretic and control-theoretic foundations for shared autonomy, safe learning-enabled control, and resilient cyber-physical systems.">
+    <title>Sandeep Banik | Shared Autonomy, Game Theory &amp; Safe Learning-Enabled Control</title>
+    <meta name="description" content="Sandeep Banik, Postdoctoral Research Associate at UIUC, develops game-theoretic and control-theoretic foundations for shared autonomy, safe learning-enabled control, and resilient cyber-physical systems.">
 
-    <!-- Google Fonts -->
+    <!-- Link previews (LinkedIn, Slack, email) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Sandeep Banik | Shared Autonomy &amp; Safe Learning-Enabled Control">
+    <meta property="og:description" content="Game- and control-theoretic foundations for deciding when autonomous systems should act, defer, or hand over control.">
+    <meta property="og:url" content="https://sandeepbanik.github.io/">
+    <meta property="og:image" content="https://sandeepbanik.github.io/images/profile-800.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://sandeepbanik.github.io/">
+
+    <!-- Structured data so search engines know who this page is about -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sandeep Banik",
+      "jobTitle": "Postdoctoral Research Associate",
+      "affiliation": {"@type": "Organization", "name": "University of Illinois Urbana-Champaign"},
+      "alumniOf": ["Michigan State University", "KU Leuven"],
+      "email": "mailto:baniksan@illinois.edu",
+      "url": "https://sandeepbanik.github.io/",
+      "image": "https://sandeepbanik.github.io/images/profile-800.jpg",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=l1mM0GAAAAAJ",
+        "https://github.com/sandeepbanik",
+        "https://linkedin.com/in/sandeepbanik"
+      ],
+      "knowsAbout": ["Shared autonomy", "Game theory", "Robust adaptive control", "Safe learning-enabled control", "Cyber-physical systems security", "Human-robot teaming"]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <!-- Academicons for Google Scholar -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <nav class="navbar">
         <div class="container">
             <a href="index.html" class="site-title">Sandeep Banik</a>
@@ -33,157 +61,215 @@
                 <a href="awards.html">Awards</a>
                 <a href="services.html">Service</a>
                 <a href="news.html">News</a>
+                <a href="./CV.pdf" class="nav-cv" target="_blank">CV</a>
             </div>
         </div>
     </nav>
 
-    <!-- Main Content -->
-    <div class="container main-content">
+    <main id="main" class="container main-content home">
 
-        <!-- Profile Section -->
-        <section class="profile-section">
-            <div class="profile-grid">
-                <!-- Left: Image and Contact -->
-                <aside class="profile-sidebar">
-                    <div class="profile-image-wrapper">
-                        <img src="./images/DSC_0090.JPG" alt="Sandeep Banik" class="profile-image">
-                    </div>
+        <!-- Hero -->
+        <header class="hero">
+            <img src="./images/profile-800.jpg" srcset="./images/profile-400.jpg 400w, ./images/profile-800.jpg 800w"
+                 sizes="(max-width: 768px) 180px, 240px" alt="Portrait of Sandeep Banik" class="hero-photo"
+                 width="240" height="240">
+            <div class="hero-text">
+                <p class="market-badge"><span class="dot" aria-hidden="true"></span>On the 2026–27 academic job market</p>
+                <h1>Sandeep Banik</h1>
+                <p class="hero-role">Postdoctoral Research Associate · Mechanical Science and Engineering<br>
+                    University of Illinois Urbana-Champaign</p>
+                <p class="hero-tagline">
+                    I build game- and control-theoretic foundations for deciding when an autonomous system should
+                    <strong>act</strong>, <strong>defer</strong>, or <strong>hand over control</strong>, with guarantees.
+                </p>
+                <div class="hero-actions">
+                    <a href="./CV.pdf" class="btn btn-primary" target="_blank">Download CV</a>
+                    <a href="mailto:baniksan@illinois.edu" class="btn">Email</a>
+                    <a href="https://scholar.google.com/citations?hl=en&amp;user=l1mM0GAAAAAJ" class="btn" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i> Scholar</a>
+                    <a href="https://github.com/sandeepbanik" class="btn" target="_blank">GitHub</a>
+                    <a href="https://linkedin.com/in/sandeepbanik" class="btn" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </header>
 
-                    <div class="contact-info">
-                        <p class="job-title">Postdoctoral Research Associate</p>
-                        <p class="affiliation">Mechanical Science and Engineering<br>University of Illinois Urbana-Champaign</p>
+        <!-- At a glance -->
+        <section class="stats" aria-label="At a glance">
+            <a class="stat" href="publications.html"><span class="stat-num">4</span><span class="stat-label">journal articles<br><small>TAC · T-RO · ACM TCPS · OJ-CSYS</small></span></a>
+            <a class="stat" href="publications.html"><span class="stat-num">15</span><span class="stat-label">conference papers<br><small>CDC · IROS · RO-MAN · L4DC</small></span></a>
+            <a class="stat" href="awards.html"><span class="stat-num">🏆</span><span class="stat-label">Best Student Paper<br><small>IEEE CSS TCSP, 2023</small></span></a>
+            <a class="stat" href="funding.html"><span class="stat-num">$950K</span><span class="stat-label">funded proposals<br><small>co-written, incl. NSF CPS</small></span></a>
+            <a class="stat" href="mentorship.html"><span class="stat-num">17</span><span class="stat-label">students mentored<br><small>Ph.D., M.S. &amp; undergrad</small></span></a>
+        </section>
 
-                        <div class="social-links">
-                            <a href="mailto:baniksan@illinois.edu">baniksan@illinois.edu</a>
-                            <a href="https://scholar.google.com/citations?hl=en&amp;user=l1mM0GAAAAAJ" target="_blank"><i class="ai ai-google-scholar"></i>Google Scholar</a>
-                            <a href="https://github.com/sandeepbanik" target="_blank">GitHub</a>
-                            <a href="https://linkedin.com/in/sandeepbanik" target="_blank">LinkedIn</a>
-                        </div>
+        <!-- About -->
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                I'm a Postdoctoral Research Associate at the University of Illinois Urbana-Champaign, working with
+                <a href="https://naira.mechse.illinois.edu/" target="_blank">Prof. Naira Hovakimyan</a>.
+                I received my Ph.D. in Electrical and Computer Engineering from Michigan State University in 2023, advised by
+                <a href="https://sites.google.com/site/bshaunak/" target="_blank">Prof. Shaunak D. Bopardikar</a>.
+                Before that, I was a research assistant at IIIT-Delhi and completed my M.Sc. at KU Leuven, Belgium.
+            </p>
+            <p>
+                My work combines dynamic game theory, robust and adaptive control, and learning to build
+                <strong>certifiable shared autonomy</strong>, <strong>adversarially resilient cyber-physical systems</strong>,
+                and <strong>safe learning-enabled control</strong> for teams of humans, robots, and AI agents.
+            </p>
+            <p class="callout">
+                <strong>I'm on the faculty job market.</strong> If you know of a position that fits, I'd be glad to hear from you at
+                <a href="mailto:baniksan@illinois.edu">baniksan@illinois.edu</a>.
+            </p>
+        </section>
 
-                        <div class="documents">
-                            <a href="./CV.pdf" class="doc-link" target="_blank"><strong>[CV]</strong></a>
-                        </div>
-                    </div>
-                </aside>
+        <!-- Research -->
+        <section id="research">
+            <h2>Research</h2>
+            <ul class="keywords" aria-label="Research keywords">
+                <li>Shared autonomy</li>
+                <li>Human–robot &amp; human–AI teaming</li>
+                <li>Learning-enabled robot control</li>
+                <li>L1 adaptive &amp; robust control</li>
+                <li>Multi-robot &amp; multi-agent coordination</li>
+                <li>Dynamic &amp; stochastic games</li>
+                <li>Distributionally robust learning</li>
+                <li>Safety &amp; security of CPS</li>
+            </ul>
 
-                <!-- Right: Bio and Content -->
-                <main class="profile-main">
-                    <h1>Sandeep Banik</h1>
+            <div class="thrusts">
+                <article class="thrust">
+                    <img class="thrust-fig" src="images/research/shared-autonomy.svg" alt="Schematic: authority shifts between a human and a robot through a takeover game" loading="lazy" width="400" height="200">
+                    <span class="thrust-num">01</span>
+                    <h3>Shared Autonomy</h3>
+                    <p>Cooperative takeover games that allocate authority between a human and an autonomous agent
+                        under stochastic human override, and principled authority switching in human–robot teams.</p>
+                    <p class="thrust-papers">Key papers:
+                        <a href="publications.html#C1">CDC '26</a> · <a href="publications.html#C2">RO-MAN '26</a> · <a href="publications.html#S3">AAMAS '27 (sub.)</a></p>
+                </article>
+                <article class="thrust">
+                    <img class="thrust-fig" src="images/research/learning-control.svg" alt="Schematic: an L1 robust layer wraps a learned policy and keeps the robot inside a guaranteed tube" loading="lazy" width="400" height="200">
+                    <span class="thrust-num">02</span>
+                    <h3>Certifiable Learning-Enabled Control</h3>
+                    <p>L1-DS, a robust control layer for learned motion policies with provable tracking bounds on
+                        black-box robots; distributionally robust imitation learning; L1 adaptive state estimation.</p>
+                    <p class="thrust-papers">Key papers:
+                        <a href="publications.html#C3">L4DC '26</a> · <a href="publications.html#C4">SciTech '26</a> · <a href="publications.html#C5">SciTech '26</a></p>
+                </article>
+                <article class="thrust">
+                    <img class="thrust-fig" src="images/research/cps-security.svg" alt="Schematic: defender and attacker contest control of nodes in a graph (FlipDyn)" loading="lazy" width="400" height="200">
+                    <span class="thrust-num">03</span>
+                    <h3>Game-Theoretic Security of CPS</h3>
+                    <p>FlipDyn, a class of dynamic games for resource takeovers in dynamical systems and graphs; games
+                        with stopping states for attack-resilient motion planning; adversary-in-the-loop defense planning.</p>
+                    <p class="thrust-papers">Key papers:
+                        <a href="publications.html#J2">TAC '26</a> · <a href="publications.html#J4">T-RO '22</a> · <a href="publications.html#C9">CDC '22 🏆</a>
+                        <br>Demos: <a href="https://www.youtube.com/watch?v=sNLKj1nmLCk" target="_blank">▶ video 1</a> · <a href="https://www.youtube.com/watch?v=ytDrRTvtU3A" target="_blank">▶ video 2</a></p>
+                </article>
+                <article class="thrust">
+                    <img class="thrust-fig" src="images/research/aerial.svg" alt="Schematic: three UAVs coordinate to reach a landing pad at the same time under uncertainty" loading="lazy" width="400" height="200">
+                    <span class="thrust-num">04</span>
+                    <h3>Safe Aerial Autonomy &amp; Multi-Agent Coordination</h3>
+                    <p>STPA for vision-based VTOL landing and take-off, potential-game coordination for time-critical
+                        multi-agent missions, and uncertainty-aware planning for UAVs.</p>
+                    <p class="thrust-papers">Key papers:
+                        <a href="publications.html#C7">SciTech '25</a> · <a href="publications.html#C6">SciTech '26</a> · <a href="publications.html#S1">ICRA (sub.)</a></p>
+                </article>
+            </div>
 
-                    <div class="bio">
-                        <p>
-                            Welcome! I'm a Postdoctoral Research Associate at the University of Illinois Urbana-Champaign,
-                            working with <a href="https://naira.mechse.illinois.edu/" target="_blank">Prof. Naira Hovakimyan</a>.
-                            I obtained my Ph.D. in Electrical and Computer Engineering from Michigan State University in 2023, advised by
-                            <a href="https://sites.google.com/site/bshaunak/" target="_blank">Prof. Shaunak D. Bopardikar</a>.
-                            Before that, I was a research assistant at IIIT-Delhi and completed my M.Sc. at KU Leuven, Belgium.
-                        </p>
+            <p class="collaboration-note">
+                <em>I'm open to research discussions and collaborations. Feel free to reach out!</em>
+            </p>
+        </section>
 
-                        <p>
-                            I develop <strong>game-theoretic and control-theoretic foundations for principled authority allocation
-                            among humans, robots, and AI agents</strong>: deciding when an autonomous system should act, defer,
-                            or hand over control, and with what guarantees. My work combines dynamic game theory, robust and
-                            adaptive control, and learning to build certifiable shared autonomy, adversarially resilient
-                            cyber-physical systems, and safe learning-enabled control.
-                        </p>
+        <!-- Selected publications -->
+        <section id="selected">
+            <h2>Selected Publications</h2>
+            <ol class="selected-pubs">
+                <li>
+                    <span class="venue-tag">IEEE TAC</span>
+                    <a class="sp-title" href="https://ieeexplore.ieee.org/abstract/document/11194725" target="_blank">FlipDyn with Control: Resource Takeover Games with Dynamics</a>
+                    <span class="sp-meta"><strong>S. Banik</strong> and S. D. Bopardikar · IEEE Transactions on Automatic Control, 2026</span>
+                </li>
+                <li>
+                    <span class="venue-tag">IEEE RO-MAN</span>
+                    <a class="sp-title" href="https://ieeexplore.ieee.org/document/11715001" target="_blank">Principled Authority Switching for Shared Autonomy in Human-Robot Teams</a>
+                    <span class="sp-meta"><strong>S. Banik</strong> and N. Hovakimyan · RO-MAN, 2026</span>
+                </li>
+                <li>
+                    <span class="venue-tag">IEEE CDC</span>
+                    <a class="sp-title" href="https://arxiv.org/abs/2509.09281" target="_blank">Flip-Team: Cooperative Takeover Games with Stochastic Human Override</a>
+                    <span class="sp-meta"><strong>S. Banik</strong> and N. Hovakimyan · CDC, 2026</span>
+                </li>
+                <li>
+                    <span class="venue-tag">IEEE T-RO</span>
+                    <a class="sp-title" href="https://ieeexplore.ieee.org/abstract/document/9626014" target="_blank">Attack-Resilient Path Planning Using Dynamic Games With Stopping States</a>
+                    <span class="sp-meta"><strong>S. Banik</strong> and S. D. Bopardikar · IEEE Transactions on Robotics, 2022</span>
+                </li>
+                <li>
+                    <span class="venue-tag">IEEE CDC</span>
+                    <a class="sp-title" href="https://ieeexplore.ieee.org/abstract/document/9992387" target="_blank">FlipDyn: A Game of Resource Takeovers in Dynamical Systems</a>
+                    <span class="sp-meta"><strong>S. Banik</strong> and S. D. Bopardikar · CDC, 2022 · <span class="award-inline">🏆 Best Student Paper Award</span></span>
+                </li>
+            </ol>
+            <p class="more-link"><a href="publications.html">All publications →</a></p>
+        </section>
 
-                        <p class="job-market">
-                            I'm on the job market. If you are aware of any opportunities, please contact me at
-                            <a href="mailto:baniksan@illinois.edu">baniksan@illinois.edu</a>!
-                        </p>
-                    </div>
-
-
-                    <!-- Recent News (kept in sync with news.html by script.js) -->
-                    <section id="recent-news">
-                        <h2>Recent News</h2>
-                        <ul class="news-list" id="recent-news-list">
-                            <li><strong>11/2026:</strong> <em>"Threshold-based Stochastic Games with Stopping States"</em> (with Shaunak D. Bopardikar) accepted in the
+        <!-- Recent News (kept in sync with news.html by script.js) -->
+        <section id="recent-news">
+            <h2>Recent News</h2>
+            <ul class="news-list" id="recent-news-list">
+                <li><strong>11/2026:</strong> <em>"Threshold-based Stochastic Games with Stopping States"</em> (with Shaunak D. Bopardikar) accepted in the
                     <a href="https://ieeecss.org/publication/open-journal-control-systems" target="_blank">IEEE Open Journal of Control Systems (OJ-CSYS)</a>.
                     The paper studies finite-horizon decision-making between a defender and a second player whose intent is unknown. <i>Paper out soon!</i></li>
-                            <li><strong>Fall 2026:</strong> Serving as Teaching Assistant for the graduate course ME 562: Robust Adaptive Control at UIUC</li>
-                            <li><strong>2026:</strong> <em>"Flip-Team: Cooperative Takeover Games with Stochastic Human Override"</em> accepted at IEEE CDC 2026</li>
-                            <li><strong>2026:</strong> <em>"Principled Authority Switching for Shared Autonomy in Human-Robot Teams"</em> accepted at IEEE RO-MAN 2026; also served as Session Co-Chair for <em>Cognition, Intent &amp; Embodied AI VIII</em></li>
-                        </ul>
-                        <p class="more-link">For more, see the <a href="news.html">News page →</a></p>
-                    </section>
-
-                    <!-- Research Interests -->
-                    <section id="research">
-                        <h2>Research Interests</h2>
-                        <ul class="keywords" aria-label="Research keywords">
-                            <li>Shared autonomy</li>
-                            <li>Human–robot &amp; human–AI teaming</li>
-                            <li>Learning-enabled robot control</li>
-                            <li>L1 adaptive &amp; robust control</li>
-                            <li>Multi-robot &amp; multi-agent coordination</li>
-                            <li>Dynamic &amp; stochastic games</li>
-                            <li>Distributionally robust learning</li>
-                            <li>Safety &amp; security of CPS</li>
-                        </ul>
-
-                        <ul class="research-list">
-                            <li><strong>Shared Autonomy:</strong> Cooperative takeover games that allocate authority between a
-                            human and an autonomous agent under stochastic human override, and principled authority switching
-                            in human–robot teams.</li>
-
-                            <li><strong>Certifiable Learning-Enabled Control:</strong> L1-DS, a robust control layer for learned
-                            motion policies with provable tracking bounds on black-box robots; distributionally robust imitation
-                            learning with a priori robustness and performance guarantees; L1 adaptive state estimation.</li>
-
-                            <li><strong>Game-Theoretic Security of Cyber-Physical Systems:</strong> FlipDyn, a class of dynamic games
-                            for resource takeovers in dynamical systems and graphs; dynamic games with stopping states for
-                            attack-resilient motion planning; adversary-in-the-loop defense planning.</li>
-
-                            <li><strong>Safe Aerial Autonomy &amp; Multi-Agent Coordination:</strong> System-Theoretic Process Analysis
-                            (STPA) for vision-based VTOL landing and take-off, potential-game coordination for time-critical
-                            multi-agent missions, and uncertainty-aware planning for UAVs.</li>
-                        </ul>
-
-                        <p class="collaboration-note">
-                            <em>I'm open to research discussions and collaborations. Feel free to reach out!</em>
-                        </p>
-                    </section>
-
-                    <!-- Positions -->
-                    <section id="positions">
-                        <h2>Positions</h2>
-                        <ul class="position-list">
-                            <li><span><strong>Postdoctoral Research Associate</strong>, University of Illinois Urbana-Champaign</span><span class="entry-date">Jan 2024 – present</span></li>
-                            <li><span><strong>Graduate Research Assistant</strong>, Michigan State University</span><span class="entry-date">Aug 2019 – Dec 2023</span></li>
-                            <li><span><strong>Ph.D. Intern, Machine Learning</strong>, Pacific Northwest National Laboratory</span><span class="entry-date">Jun 2022 – Aug 2022</span></li>
-                            <li><span><strong>Research Assistant</strong>, IIIT-Delhi, India</span><span class="entry-date">Jul 2018 – Jul 2019</span></li>
-                            <li><span><strong>M.Sc. Thesis Researcher</strong>, KU Leuven / Siemens Industry Software NV, Belgium</span><span class="entry-date">May 2016 – May 2017</span></li>
-                        </ul>
-                    </section>
-
-                    <!-- Education -->
-                    <section id="education">
-                        <h2>Education</h2>
-                        <ul class="education-list">
-                            <li>
-                                <strong>Ph.D. in Electrical &amp; Computer Engineering</strong>, Michigan State University, USA, 2019–2023
-                                <br><span class="edu-detail">Dissertation: <em>Adversarial Modeling in Game-Theoretic Frameworks for Securing Cyber-Physical Systems</em></span>
-                                <br><span class="edu-detail">Advisor: Prof. Shaunak D. Bopardikar | GPA: 4.0/4.0</span>
-                            </li>
-                            <li>
-                                <strong>M.Sc. in Mechanical Engineering</strong>, KU Leuven, Belgium, 2015–2017
-                                <br><span class="edu-detail">Thesis research with Siemens Industry Software NV and Ford Proving Grounds</span>
-                            </li>
-                            <li>
-                                <strong>B.Eng. in Mechanical Engineering</strong>, Visvesvaraya Technological University, India, 2010–2014
-                            </li>
-                        </ul>
-                    </section>
-
-                </main>
-            </div>
+                <li><strong>Fall 2026:</strong> Serving as Teaching Assistant for the graduate course ME 562: Robust Adaptive Control at UIUC</li>
+                <li><strong>2026:</strong> <em>"Flip-Team: Cooperative Takeover Games with Stochastic Human Override"</em> accepted at IEEE CDC 2026</li>
+                <li><strong>2026:</strong> <em>"Principled Authority Switching for Shared Autonomy in Human-Robot Teams"</em> accepted at IEEE RO-MAN 2026; also served as Session Co-Chair for <em>Cognition, Intent &amp; Embodied AI VIII</em></li>
+            </ul>
+            <p class="more-link"><a href="news.html">All news →</a></p>
         </section>
-    </div>
 
-    <!-- Footer -->
+        <!-- Positions & Education side by side -->
+        <div class="two-col">
+            <section id="positions">
+                <h2>Positions</h2>
+                <ul class="position-list">
+                    <li><span><strong>Postdoctoral Research Associate</strong><br>University of Illinois Urbana-Champaign</span><span class="entry-date">2024 – present</span></li>
+                    <li><span><strong>Graduate Research Assistant</strong><br>Michigan State University</span><span class="entry-date">2019 – 2023</span></li>
+                    <li><span><strong>Ph.D. Intern, Machine Learning</strong><br>Pacific Northwest National Laboratory</span><span class="entry-date">Summer 2022</span></li>
+                    <li><span><strong>Research Assistant</strong><br>IIIT-Delhi, India</span><span class="entry-date">2018 – 2019</span></li>
+                    <li><span><strong>M.Sc. Thesis Researcher</strong><br>KU Leuven / Siemens Industry Software NV</span><span class="entry-date">2016 – 2017</span></li>
+                </ul>
+            </section>
+
+            <section id="education">
+                <h2>Education</h2>
+                <ul class="education-list">
+                    <li>
+                        <strong>Ph.D., Electrical &amp; Computer Engineering</strong><br>Michigan State University, 2023
+                        <br><span class="edu-detail">Dissertation: <em>Adversarial Modeling in Game-Theoretic Frameworks for Securing Cyber-Physical Systems</em></span>
+                        <br><span class="edu-detail">Advisor: Prof. Shaunak D. Bopardikar · GPA 4.0/4.0</span>
+                    </li>
+                    <li>
+                        <strong>M.Sc., Mechanical Engineering</strong><br>KU Leuven, Belgium, 2017
+                        <br><span class="edu-detail">Thesis research with Siemens Industry Software NV and Ford Proving Grounds</span>
+                    </li>
+                    <li>
+                        <strong>B.Eng., Mechanical Engineering</strong><br>Visvesvaraya Technological University, India, 2014
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+    </main>
+
     <footer class="footer">
         <div class="container">
+            <p class="footer-links">
+                <a href="mailto:baniksan@illinois.edu">baniksan@illinois.edu</a> ·
+                <a href="https://scholar.google.com/citations?hl=en&amp;user=l1mM0GAAAAAJ" target="_blank">Google Scholar</a> ·
+                <a href="https://github.com/sandeepbanik" target="_blank">GitHub</a> ·
+                <a href="https://linkedin.com/in/sandeepbanik" target="_blank">LinkedIn</a>
+            </p>
             <p>© <span id="year">2026</span> Sandeep Banik. Last updated: <span id="last-updated">November 2026</span>.</p>
         </div>
     </footer>
