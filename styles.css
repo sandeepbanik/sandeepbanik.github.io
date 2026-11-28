@@ -4,15 +4,19 @@
 
 :root {
     /* Colors - Clean Academic */
-    --color-primary: #2c3e50;
-    --color-link: #2980b9;
-    --color-link-hover: #3498db;
+    --color-primary: #1f3a5f;
+    --color-link: #1f6fb2;
+    --color-link-hover: #155a92;
     --color-text: #333;
     --color-text-light: #666;
     --color-border: #ddd;
     --color-bg: #fff;
     --color-bg-alt: #f8f9fa;
-    --color-accent: #e74c3c;
+    --color-accent: #c0392b;
+    --color-highlight: #e8f1fa;
+    --color-success: #1e8e5a;
+    --radius: 10px;
+    --shadow: 0 1px 2px rgba(31, 58, 95, 0.06), 0 4px 14px rgba(31, 58, 95, 0.06);
 
     /* Typography */
     --font-serif: 'Lora', Georgia, serif;
@@ -872,18 +876,475 @@ details[open] summary {
         position: static;
         margin-right: 0.3rem;
     }
+}
 
-    .pub-list li {
-        padding-left: 0;
+/* ===================================
+   Accessibility
+   =================================== */
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: var(--color-primary);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    z-index: 2000;
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 0.5rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+    border-radius: 3px;
+}
+
+/* ===================================
+   Navbar CV pill
+   =================================== */
+
+.nav-links a.nav-cv {
+    font-weight: 600;
+    color: #fff;
+    background: var(--color-primary);
+    padding: 0 0.75rem;
+    border-radius: 999px;
+}
+
+.nav-links a.nav-cv:hover {
+    background: var(--color-link);
+    color: #fff;
+    text-decoration: none;
+}
+
+@media (max-width: 1040px) {
+    .js .nav-links a.nav-cv {
+        background: none;
+        color: var(--color-primary);
+        border-radius: 0;
+        padding: 0.6rem 0.25rem;
+    }
+}
+
+/* ===================================
+   Home: hero
+   =================================== */
+
+.home {
+    max-width: 960px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 2.5rem 0 2rem;
+}
+
+.hero-photo {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 0 0 1px var(--color-border), var(--shadow);
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.35rem;
+}
+
+.hero-role {
+    color: var(--color-text-light);
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.hero-tagline {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    line-height: 1.55;
+    color: var(--color-primary);
+    margin-bottom: 1.25rem;
+}
+
+.market-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--color-success);
+    background: #e9f6ef;
+    border: 1px solid #bfe3cf;
+    padding: 0.2rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.market-badge .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-success);
+    box-shadow: 0 0 0 0 rgba(30, 142, 90, 0.5);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    70% { box-shadow: 0 0 0 8px rgba(30, 142, 90, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(30, 142, 90, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .market-badge .dot { animation: none; }
+    html { scroll-behavior: auto; }
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--color-primary);
+    background: #fff;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+    border-color: var(--color-link);
+    color: var(--color-link);
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--color-link);
+    border-color: var(--color-link);
+    color: #fff;
+}
+
+/* ===================================
+   Home: at-a-glance stats
+   =================================== */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.75rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: var(--color-bg-alt);
+    color: var(--color-text);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat:hover {
+    text-decoration: none;
+    border-color: var(--color-link);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+    color: var(--color-text);
+}
+
+.stat-num {
+    font-family: var(--font-serif);
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.stat-label small {
+    font-weight: 400;
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+}
+
+/* ===================================
+   Home: callout, research thrusts
+   =================================== */
+
+.callout {
+    margin-top: 1.25rem;
+    padding: 0.9rem 1.1rem;
+    border-left: 4px solid var(--color-link);
+    background: var(--color-highlight);
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.thrusts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.thrust {
+    position: relative;
+    padding: 1.25rem 1.25rem 1rem;
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--color-link);
+    border-radius: var(--radius);
+    background: #fff;
+    transition: box-shadow 0.2s ease;
+}
+
+.thrust:hover {
+    box-shadow: var(--shadow);
+}
+
+.thrust-num {
+    font-family: var(--font-serif);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-link);
+    letter-spacing: 0.08em;
+}
+
+.thrust h3 {
+    margin: 0.2rem 0 0.5rem;
+    font-size: 1.15rem;
+}
+
+.thrust p {
+    font-size: 0.97rem;
+    margin-bottom: 0.6rem;
+}
+
+.thrust-papers {
+    font-size: 0.88rem !important;
+    color: var(--color-text-light);
+    margin-bottom: 0 !important;
+}
+
+.thrust-papers a {
+    font-weight: 600;
+}
+
+/* ===================================
+   Home: selected publications
+   =================================== */
+
+.selected-pubs {
+    list-style: none;
+    padding: 0;
+}
+
+.selected-pubs li {
+    display: grid;
+    grid-template-columns: 7.5rem 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.selected-pubs li:last-child {
+    border-bottom: none;
+}
+
+.venue-tag {
+    grid-row: 1 / span 2;
+    align-self: start;
+    justify-self: start;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--color-primary);
+    background: var(--color-highlight);
+    border-radius: 4px;
+    padding: 0.15rem 0.5rem;
+    margin-top: 0.2rem;
+    white-space: nowrap;
+}
+
+.sp-title {
+    font-weight: 600;
+    color: var(--color-primary);
+    line-height: 1.4;
+}
+
+.sp-meta {
+    font-size: 0.92rem;
+    color: var(--color-text-light);
+}
+
+.award-inline {
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+/* ===================================
+   Home: two columns
+   =================================== */
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+}
+
+.two-col .position-list li {
+    line-height: 1.45;
+}
+
+.home .education-list li {
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.footer-links {
+    margin-bottom: 0.4rem !important;
+}
+
+/* ===================================
+   Publications filter
+   =================================== */
+
+.pub-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.pub-filter input {
+    flex: 1 1 240px;
+    font: inherit;
+    padding: 0.45rem 0.9rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+}
+
+.pub-filter input:focus {
+    outline: 2px solid var(--color-link);
+    outline-offset: 1px;
+}
+
+.pub-filter .chip {
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.pub-filter .chip[aria-pressed="true"] {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+}
+
+.pub-count {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+}
+
+/* ===================================
+   Home: responsive
+   =================================== */
+
+@media (max-width: 860px) {
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        gap: 1.25rem;
+        padding-top: 1.5rem;
     }
 
-    /* ===================================
+    .hero-photo {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .thrusts,
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .selected-pubs li {
+        grid-template-columns: 1fr;
+    }
+
+    .venue-tag {
+        grid-row: auto;
+        margin-bottom: 0.3rem;
+    }
+}
+
+/* ===================================
    Print Styles
    =================================== */
 
 @media print {
     .navbar,
-    .footer {
+    .footer,
+    .skip-link,
+    .hero-actions,
+    .pub-filter {
         display: none;
     }
 
@@ -897,7 +1358,32 @@ details[open] summary {
         text-decoration: underline;
     }
 
-    .profile-grid {
+    .profile-grid,
+    .two-col,
+    .thrusts {
         grid-template-columns: 1fr;
     }
+}
+
+@media (max-width: 560px) {
+    .stats .stat:last-child {
+        grid-column: span 2;
+    }
+}
+
+/* Research figures */
+.thrust {
+    padding-top: 0;
+    overflow: hidden;
+}
+
+.thrust-fig {
+    display: block;
+    width: calc(100% + 2.5rem);
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    margin: 0 -1.25rem 0.9rem;
+    border-bottom: 1px solid var(--color-border);
+    background: #f4f8fc;
 }
